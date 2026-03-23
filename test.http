@@ -1,0 +1,18 @@
+/*
+# HTTP Server Tests
+*/
+@host http://localhost:8080
+/*
+## Static Website Requests
+*/
+###
+TODO: index.html
+###
+TODO: styles/site.css
+/*
+## API Requests
+*/
+###
+TODO: documents JSON
+###
+TODO: missing resource
